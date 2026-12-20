@@ -61,7 +61,7 @@
 
 <div class="content">
     <h1>Privacy Policy</h1>
-    <p class="updated">Last updated: July 2026</p>
+    <p class="updated">Last updated: December 2026</p>
 
     <p>SNTech ("we", "our", or "us") built the Phrazlo app as a free Android application. This page informs you of our policies regarding the collection, use, and disclosure of personal information when you use our app.</p>
 
@@ -69,14 +69,15 @@
     <p>We collect the minimum information necessary to provide our service:</p>
     <ul>
         <li><strong>Device ID:</strong> We use your device's Android ID to track daily usage limits and prevent abuse. We do not use this identifier to identify you personally, and it is not linked to your name, email, or any other personal information.</li>
-        <li><strong>Usage data:</strong> We record the number of rewrite requests made per day per device to enforce free tier limits. We do not store the content of your text.</li>
-        <li><strong>Text content:</strong> Text you submit for rewriting is sent to our AI provider (Groq) for processing. We do not store or log the content of your text on our own servers.</li>
+        <li><strong>Usage data:</strong> We record the number of rewrite requests made per day per device to enforce free tier limits. We do not store the content of your text, except when you choose to flag a response (see "Flagging a Response" below).</li>
+        <li><strong>Text content:</strong> Text you submit for rewriting is sent to our AI provider (Groq) for processing. We do not store or log the content of your text on our own servers, except when you choose to flag a response (see "Flagging a Response" below).</li>
     </ul>
 
     <h2>Information We Do Not Collect</h2>
     <ul>
         <li>We do not collect your name, email address, or any personal identifiers</li>
         <li>We do not collect your location</li>
+        <li>We do not collect or store your age or age range. Where your device provides one, it is read on your device only (see "Age Signals and Age-Appropriate Features" below)</li>
         <li>We do not collect payment information</li>
         <li>We do not use advertising networks or tracking SDKs</li>
         <li>We do not sell your data to third parties</li>
@@ -87,6 +88,8 @@
         <li>To enforce daily free tier usage limits</li>
         <li>To prevent abuse of our API</li>
         <li>To improve the reliability of our service</li>
+        <li>To review responses that you choose to flag, so we can analyse and improve the quality and safety of rewrites</li>
+        <li>To provide age-appropriate features, such as turning off flagging for users identified as under 18</li>
         <li>To automatically screen submitted text and generated results for content that violates our Terms of Use, such as unlawful, hateful, or sexually exploitative content</li>
     </ul>
 
@@ -95,30 +98,57 @@
     <ul>
         <li><strong>Groq:</strong> AI processing provider. Text you submit is sent to Groq to generate the rewritten output. Groq does not retain this content after generating a response, by default. Groq may temporarily retain inputs and outputs — for up to 30 days — solely to troubleshoot platform errors or investigate suspected misuse of their service; this is Groq's standard policy across all applications built on their platform, not something specific to Phrazlo, and this data is not used to train AI models. Groq acts solely as our data processor for this feature: it receives your text only to generate a rewrite on our behalf and does not use it for its own independent purposes. See Groq's data policy at <a href="https://console.groq.com/docs/your-data">console.groq.com/docs/your-data</a> and privacy policy at <a href="https://groq.com/privacy">groq.com/privacy</a>.</li>
         <li><strong>MongoDB Atlas:</strong> Database provider used to store anonymised usage counts. See MongoDB's privacy policy at <a href="https://www.mongodb.com/legal/privacy/privacy-policy">mongodb.com/legal/privacy/privacy-policy</a>.</li>
+        <li><strong>Google Play (Play Age Signals API):</strong> Where available, Phrazlo uses Google Play's Age Signals API to receive an age range or supervision status from Google Play on your device. This is processed on your device only. See "Age Signals and Age-Appropriate Features" below.</li>
     </ul>
     <!--
     <h2>Content Screening</h2>
     <p>To keep Phrazlo safe and lawful to use, text you submit and the results generated may be automatically screened for offensive language, sexual content, or other content that violates our Terms of Use, before you see a result. This screening happens automatically and no submitted text is manually reviewed or read by a person as part of this process. If content is blocked by this screening, we do not display the generated result to you.</p>
     -->
+    <h2>Flagging a Response</h2>
+    <p>Phrazlo lets you flag a rewrite result that you think is wrong, unsafe, or unhelpful. Flagging is optional and is the only situation in which we store the text you submit. When you flag a response, we store:</p>
+    <ul>
+        <li>The text you submitted for that rewrite (the request)</li>
+        <li>The response that was generated</li>
+        <li>The reason you selected for flagging it</li>
+    </ul>
+    <p>We use flagged reports only to analyse and improve the quality and safety of Phrazlo. Nothing is stored unless you flag a response. Because you can type anything into Phrazlo, a flagged request may contain personal information, so please do not flag a response if you do not want that text sent to us.</p>
+    <p>Flagging works differently depending on your age information, as described below:</p>
+    <ul>
+        <li><strong>Users identified as under 18:</strong> The flag feature is not available, and no request, response, or reason is sent to or stored by us.</li>
+        <li><strong>Users identified as 18 or over:</strong> The flag feature is available.</li>
+        <li><strong>Users whose age is unknown or not shared:</strong> The flag feature is available, but we ask you to confirm before anything is sent, with a notice that your text and the response will be sent to us. If you do not confirm, nothing is sent.</li>
+    </ul>
+    <p>These rules apply to all users, wherever you are located. When you submit a flag, the app also sends a simple yes/no confirmation that flagging is permitted for you. This does not include your age or age range, and our servers do not accept flagged reports without it.</p>
+
+    <h2>Age Signals and Age-Appropriate Features</h2>
+    <p>In some regions, and where you choose to share it, Google Play can tell apps whether a user is under 18, within an age range, or supervised, through the Play Age Signals API. Phrazlo uses this information only to decide whether the flag feature is available to you.</p>
+    <ul>
+        <li>Age information is read on your device. It is not sent to, logged by, or stored on SNTech servers.</li>
+        <li>We do not use age information for advertising, marketing, profiling, or analytics.</li>
+        <li>You are not required to share your age to use Phrazlo's rewrite features. If no age information is available, or you decline to share it, Phrazlo works as normal, and flagging requires your explicit confirmation as described above.</li>
+        <li>The app checks again each time it opens, so changes to your age information, such as turning 18, are reflected without any action from you.</li>
+    </ul>
+
     <h2>Your Consent</h2>
-    <p>The first time you use Phrazlo's rewrite feature, we show you a brief notice explaining that your submitted text is sent to our AI partner (Groq) for processing, with a link to this Privacy Policy. By tapping "Continue" on that notice, you consent to your text being processed as described above. If you do not agree, you can decline and the rewrite feature will not be used.</p>
+    <p>The first time you use Phrazlo's rewrite feature, we show you a brief notice explaining that your submitted text is sent to our AI partner (Groq) for processing, with a link to this Privacy Policy. By tapping "Continue" on that notice, you consent to your text being processed as described above. If you do not agree, you can decline and the rewrite feature will not be used. Flagging a response is a separate choice: nothing is stored unless you flag a response, and where your age is unknown or not shared, we ask you to confirm before anything is sent.</p>
     
     <h2>Data Storage and Security</h2>
-    <p>Usage data is stored securely in MongoDB Atlas. We implement industry standard security measures to protect against unauthorised access. Your text content is never stored on our own servers — it passes through to Groq for processing and our servers do not log or retain it. See the Third Party Services section above for how Groq itself handles this data on its end.</p>
+    <p>Usage data is stored securely in MongoDB Atlas. We implement industry standard security measures to protect against unauthorised access. Your text content is not stored on our own servers during normal use — it passes through to Groq for processing and our servers do not log or retain it. The only exception is a response you choose to flag, which is stored as described in "Flagging a Response" above. See the Third Party Services section above for how Groq itself handles this data on its end.</p>
 
     <p>Your rewrite history is saved locally on your device only. We have no access to it and it is never transmitted to or stored on our servers. You can delete individual history entries or clear all history at any time from within the app. Uninstalling the app permanently removes this local history.</p>
 
     <h2>Data Retention</h2>
     <p>We retain anonymised usage counts for up to 90 days for the purpose of enforcing daily limits. After 90 days, old usage records are automatically deleted.</p>
+    <p>Flagged reports (the request, response, and reason) are retained for up to 90 days, after which they are deleted. You can ask us to delete a flagged report earlier by contacting us at the address below.</p>
 
     <h2>Children's Privacy</h2>
-    <p>Phrazlo is not directed at children under the age of 13. We do not knowingly collect personal information from children under 13.</p>
+    <p>Phrazlo is not directed at children under the age of 13. We do not knowingly collect personal information from children under 13. For users identified as under 18, we turn off the flag feature so that no request, response, or reason is sent to or stored by us. If you believe a child has flagged a response, please contact us and we will delete it.</p>
 
     <h2>Changes to This Policy</h2>
     <p>We may update this privacy policy from time to time. We will notify users of any significant changes by updating the date at the top of this page. Continued use of the app after changes constitutes acceptance of the updated policy.</p>
 
     <h2>Your Rights</h2>
-    <p>Since we do not collect personally identifiable information, there is no personal data to access, correct, or delete. If you have questions about the anonymised data associated with your device ID, please contact us.</p>
+    <p>We do not collect your name, email address, or other directly identifying information, so there is generally no personal profile to access or correct. If you flagged a response and want it deleted, or have questions about the anonymised data associated with your device ID, please contact us. We will delete a flagged report where we can reasonably identify it, and because we hold no account details for you, we may ask for details of the flagged text to find it.</p>
 
     <h2>Contact Us</h2>
     <p>If you have any questions about this privacy policy, please contact us at <a href="mailto:snapps.connect@gmail.com">snapps.connect@gmail.com</a>.</p>
